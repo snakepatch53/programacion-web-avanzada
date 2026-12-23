@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="{{ str_replace('_', '-', app()->getLocale()) }}" @class(['dark' => ($appearance ?? 'system') == 'dark'])>
+
+<head>
+
+    @if (isset($page['props']['seo_tags']))
+        {!! $page['props']['seo_tags'] !!}
+    @else
+        <title inertia>{{ config('app.name', 'Laravel') }}</title>
+    @endif
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    {{-- Inline script to detect system dark mode preference and apply it immediately --}}
+    <script>
+        (function() {
+            const appearance = '{{ $appearance ?? 'system' }}';
+            if (appearance === 'system') {
+                const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+                if (prefersDark) document.documentElement.classList.add('dark');
+            }
+        })();
+    </script>
+
+    {{-- Inline style to set the HTML background color based on our theme in app.css --}}
+    <style>
+        html {
+            background-color: var(--color-background, #ffffff);
+        }
+
+        html.dark {
+            background-color: var(--color-background-dark, #0a0e14);
+        }
+    </style>
+
+    {{-- fonts web | ini --}}
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    {{-- fonts web | end --}}
+
+    @isset($info['favicon'])
+        <link rel="icon" href="{{ $info['favicon'] }}?v=2" type="image/webp">
+        <link rel="shortcut icon" href="/favicon.ico?v=2" type="image/x-icon">
+    @endisset
+
+    @routes
+    @viteReactRefresh
+    @vite(['resources/js/app.tsx', "resources/js/pages/{$page['component']}.tsx"])
+    @inertiaHead
+</head>
+
+<body class="font-primary antialiased">
+    @inertia
+</body>
+
+</html>

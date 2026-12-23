@@ -1,0 +1,13 @@
+# Base Laravel + React + Inertia — IST Sucúa
+
+> Documentación y panel de administración de una base Laravel 12 + Inertia 2 + React 19 + Tailwind CSS 4 para la carrera de Desarrollo de Software del Instituto Superior Tecnológico Sucúa.
+
+## Secciones
+
+- [Documentación](https://istsucua.edu.ec/docs): instalación, arquitectura, páginas, estilos, estado, base de datos, testing y despliegue.
+- [Blog](https://istsucua.edu.ec/blog): notas y ejemplos de la base.
+- [Panel](https://istsucua.edu.ec/login): acceso al panel de administración.
+
+## Stack
+
+Laravel, Inertia, React, TypeScript, Tailwind CSS, MySQL y PHPUnit.
