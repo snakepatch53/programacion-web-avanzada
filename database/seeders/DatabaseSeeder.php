@@ -13,6 +13,7 @@ class DatabaseSeeder extends Seeder
             InfoSeeder::class,
             ImageSeeder::class,
             PostSeeder::class,
+            EstudianteSeeder::class,
             StorageSeeder::class,
         ]);
     }

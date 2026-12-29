@@ -7,6 +7,7 @@ use App\Http\Controllers\Guest\ContactController;
 use App\Http\Controllers\Guest\DocsController;
 use App\Http\Controllers\Guest\NewPasswordController;
 use App\Http\Controllers\Guest\PasswordResetLinkController;
+use App\Http\Controllers\Guest\EstudianteController;
 use Illuminate\Support\Facades\Route;
 
 /*
@@ -37,4 +38,11 @@ Route::middleware('guest')->name('guest.')->group(function () {
     Route::post('forgot-password', [PasswordResetLinkController::class, 'store'])->name('password.email');
     Route::get('reset-password/{token}', [NewPasswordController::class, 'create'])->name('password.reset');
     Route::post('reset-password', [NewPasswordController::class, 'store'])->name('password.store');
+
+    Route::resource('estudiantes', EstudianteController::class)->names('estudiantes');
+});
+
+
+Route::get('/test', function(){
+    return inertia('guest/form-test');
 });

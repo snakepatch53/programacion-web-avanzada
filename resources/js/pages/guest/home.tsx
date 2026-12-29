@@ -18,7 +18,7 @@ export default function Home({ info, groups, posts }: HomeProps) {
     return (
         <SiteLayout title="Documentación" description="Documentación de la base Laravel + React + Inertia del Instituto Superior Tecnológico Sucúa.">
             <section className="bg-brand text-brand-foreground relative overflow-hidden">
-                <LeafMark className="pointer-events-none absolute top-10 -right-24 h-[38rem] w-[38rem] text-white/5" />
+                <LeafMark className="pointer-events-none absolute top-10 -right-24 size-152 text-white/5" />
                 <div className="relative mx-auto grid max-w-7xl gap-12 px-4 py-16 sm:px-6 lg:grid-cols-[1.1fr_.9fr] lg:items-center lg:px-8 lg:py-20">
                     <div>
                         <p className="flex items-center gap-3 text-sm font-medium text-white/75">

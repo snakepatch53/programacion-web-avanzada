@@ -30,6 +30,33 @@ declare module 'ziggy-js' {
         }
     ],
     "guest.password.store": [],
+    "guest.estudiantes.index": [],
+    "guest.estudiantes.create": [],
+    "guest.estudiantes.store": [],
+    "guest.estudiantes.show": [
+        {
+            "name": "estudiante",
+            "required": true
+        }
+    ],
+    "guest.estudiantes.edit": [
+        {
+            "name": "estudiante",
+            "required": true
+        }
+    ],
+    "guest.estudiantes.update": [
+        {
+            "name": "estudiante",
+            "required": true
+        }
+    ],
+    "guest.estudiantes.destroy": [
+        {
+            "name": "estudiante",
+            "required": true
+        }
+    ],
     "auth.home": [],
     "auth.components": [],
     "auth.posts.index": [],
