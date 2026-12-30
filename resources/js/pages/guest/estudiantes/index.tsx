@@ -3,7 +3,7 @@ import { Link } from '@inertiajs/react';
 export default function CrudStudents({ estudiantes }) {
     return (
         <div className="flex flex-col gap-5 p-5">
-            <Link className="rounded border p-3 text-center" href={route('guest.estudiantes.create')}>
+            <Link className="rounded border bg-blue-500 p-3 text-center" href={route('guest.estudiantes.create')}>
                 Nuevo
             </Link>
             <table className="border">
